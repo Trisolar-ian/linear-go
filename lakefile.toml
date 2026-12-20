@@ -1,0 +1,5 @@
+name = "linear-go"
+version = "0.1.0"
+defaultTargets = ["LinearGo"]
+[[lean_lib]]
+name = "LinearGo"

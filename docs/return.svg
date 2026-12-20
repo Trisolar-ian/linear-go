@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="470" viewBox="0 0 940 470" role="img" aria-labelledby="title desc">
+<title id="title">Three moves to repeat a six-point position</title>
+<desc id="desc">White plays at three. Black captures two stones at one. White captures one stone at two, restoring the starting board. K2 permits this draw. K3 forbids the last move.</desc>
+<defs>
+<radialGradient id="b" cx="31%" cy="23%" r="76%"><stop stop-color="#555b5e"/><stop offset="1" stop-color="#111519"/></radialGradient>
+<radialGradient id="w" cx="30%" cy="18%" r="80%"><stop stop-color="white"/><stop offset="1" stop-color="#eceae2"/></radialGradient>
+</defs>
+<rect width="940" height="470" fill="#faf7ef" rx="12"/>
+<g font-family="system-ui, sans-serif" fill="#172b30">
+<text x="32" y="46" font-size="25" font-weight="700">A three-move return</text>
+<text x="908" y="45" font-size="18" text-anchor="end" fill="#546365">1 × 6   /   White to play</text>
+<text x="280" y="84" text-anchor="middle" font-size="16" fill="#6d644f">1</text>
+<text x="349" y="84" text-anchor="middle" font-size="16" fill="#6d644f">2</text>
+<text x="418" y="84" text-anchor="middle" font-size="16" fill="#6d644f">3</text>
+<text x="487" y="84" text-anchor="middle" font-size="16" fill="#6d644f">4</text>
+<text x="556" y="84" text-anchor="middle" font-size="16" fill="#6d644f">5</text>
+<text x="625" y="84" text-anchor="middle" font-size="16" fill="#6d644f">6</text>
+<text x="32" y="132" font-size="20" font-weight="600">After Black passes</text><rect x="238" y="93" width="430" height="64" rx="9" fill="#ebc684"/><path d="M280 125h345" stroke="#65481c" stroke-width="2"/><text x="700" y="132" font-size="19">White trails 2–3</text>
+<path d="M280 114v22" stroke="#65481c" stroke-width="2"/>
+<path d="M349 114v22" stroke="#65481c" stroke-width="2"/>
+<circle cx="349" cy="125" r="23" fill="url(#w)" stroke="#574527" stroke-width="1"/>
+<path d="M418 114v22" stroke="#65481c" stroke-width="2"/>
+<path d="M487 114v22" stroke="#65481c" stroke-width="2"/>
+<circle cx="487" cy="125" r="23" fill="url(#b)" stroke="#574527" stroke-width="1"/>
+<path d="M556 114v22" stroke="#65481c" stroke-width="2"/>
+<circle cx="556" cy="125" r="23" fill="url(#b)" stroke="#574527" stroke-width="1"/>
+<path d="M625 114v22" stroke="#65481c" stroke-width="2"/>
+<text x="32" y="210" font-size="20" font-weight="600">White 3</text><rect x="238" y="171" width="430" height="64" rx="9" fill="#ebc684"/><path d="M280 203h345" stroke="#65481c" stroke-width="2"/><text x="700" y="210" font-size="19">White joins</text>
+<path d="M280 192v22" stroke="#65481c" stroke-width="2"/>
+<path d="M349 192v22" stroke="#65481c" stroke-width="2"/>
+<circle cx="349" cy="203" r="23" fill="url(#w)" stroke="#574527" stroke-width="1"/>
+<path d="M418 192v22" stroke="#65481c" stroke-width="2"/>
+<circle cx="418" cy="203" r="23" fill="url(#w)" stroke="#574527" stroke-width="1"/>
+<circle cx="418" cy="203" r="7" fill="#d45831" stroke="white"/>
+<path d="M487 192v22" stroke="#65481c" stroke-width="2"/>
+<circle cx="487" cy="203" r="23" fill="url(#b)" stroke="#574527" stroke-width="1"/>
+<path d="M556 192v22" stroke="#65481c" stroke-width="2"/>
+<circle cx="556" cy="203" r="23" fill="url(#b)" stroke="#574527" stroke-width="1"/>
+<path d="M625 192v22" stroke="#65481c" stroke-width="2"/>
+<text x="32" y="288" font-size="20" font-weight="600">Black 1</text><rect x="238" y="249" width="430" height="64" rx="9" fill="#ebc684"/><path d="M280 281h345" stroke="#65481c" stroke-width="2"/><text x="700" y="288" font-size="19">Black takes two</text>
+<path d="M280 270v22" stroke="#65481c" stroke-width="2"/>
+<circle cx="280" cy="281" r="23" fill="url(#b)" stroke="#574527" stroke-width="1"/>
+<circle cx="280" cy="281" r="7" fill="#d45831" stroke="white"/>
+<path d="M349 270v22" stroke="#65481c" stroke-width="2"/>
+<path d="M418 270v22" stroke="#65481c" stroke-width="2"/>
+<path d="M487 270v22" stroke="#65481c" stroke-width="2"/>
+<circle cx="487" cy="281" r="23" fill="url(#b)" stroke="#574527" stroke-width="1"/>
+<path d="M556 270v22" stroke="#65481c" stroke-width="2"/>
+<circle cx="556" cy="281" r="23" fill="url(#b)" stroke="#574527" stroke-width="1"/>
+<path d="M625 270v22" stroke="#65481c" stroke-width="2"/>
+<text x="32" y="366" font-size="20" font-weight="600">White 2</text><rect x="238" y="327" width="430" height="64" rx="9" fill="#ebc684"/><path d="M280 359h345" stroke="#65481c" stroke-width="2"/><text x="700" y="366" font-size="19">Back to the start</text>
+<path d="M280 348v22" stroke="#65481c" stroke-width="2"/>
+<path d="M349 348v22" stroke="#65481c" stroke-width="2"/>
+<circle cx="349" cy="359" r="23" fill="url(#w)" stroke="#574527" stroke-width="1"/>
+<circle cx="349" cy="359" r="7" fill="#d45831" stroke="white"/>
+<path d="M418 348v22" stroke="#65481c" stroke-width="2"/>
+<path d="M487 348v22" stroke="#65481c" stroke-width="2"/>
+<circle cx="487" cy="359" r="23" fill="url(#b)" stroke="#574527" stroke-width="1"/>
+<path d="M556 348v22" stroke="#65481c" stroke-width="2"/>
+<circle cx="556" cy="359" r="23" fill="url(#b)" stroke="#574527" stroke-width="1"/>
+<path d="M625 348v22" stroke="#65481c" stroke-width="2"/>
+<text x="32" y="444" font-size="19" font-weight="600" fill="#006758">K₂   Legal return · Draw</text>
+<text x="908" y="444" text-anchor="end" font-size="19" font-weight="600" fill="#9a3421">K₃   White 2 is illegal</text>
+</g></svg>
